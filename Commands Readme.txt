@@ -1,4 +1,4 @@
-BackEnd-Commands
+BackEnd-Commands:
 * On command prompt, cd into your project folder (cd <Your-Project-folder>).
 
 * To connect SQL  server from terminal:
@@ -32,10 +32,9 @@ BackEnd-Commands
 * To run the test cases in CMD, Run the following command to test the application:
 	(TaxManagement .Tests/dotnet test --logger "console;verbosity=detailed")
 	(You can run this command multiple times to identify the test case status,and refactor code  to make maximum test cases passed before final submission)             
-* You need to use CTRL+Shift+B - command compulsorily on code IDE, before final submission as well. This will push or save the updated contents in the internal git/repository, and will be used to evaluate the code quality.
 
 
-FrontEnd-Commands
+FrontEnd-Commands:
 * You can follow series of command to setup Angular environment once you are in your project-name folder:
 
 * Follow the steps below to install and use Node.js version 18.20.3 using nvm:
@@ -59,5 +58,3 @@ FrontEnd-Commands
 * npm run start -> To compile and deploy the project in browser. You can press <Ctrl> key while clicking on localhost:4200 to open project in browser -> takes 2 to 3 min
 
 * npm run test -> to run all test cases. It is mandatory to run this command before submission of workspace -> takes 5 to 6 min
-
-* You need to use CTRL+Shift+B - command compulsorily on code IDE, before final submission as well. This will push or save the updated contents in the internal git/repository, and will be used to evaluate the code quality.
