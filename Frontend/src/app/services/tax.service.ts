@@ -7,7 +7,7 @@ import { Tax } from '../models/tax-management.model';
   providedIn: 'root'
 })
 export class TaxService {
-  private apiUrl = 'http://127.0.0.1:8081/taxmanagement/api/taxes';
+  private apiUrl = '';
 
   constructor(private http: HttpClient) { }
 
